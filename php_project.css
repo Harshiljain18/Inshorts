@@ -1,0 +1,17 @@
+.left{
+    margin-left: 200px;
+}
+.login-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background-color: #6096ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.login-btn:hover {
+    background-color: #4a7ed6;
+}
